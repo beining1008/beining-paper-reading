@@ -1,0 +1,65 @@
+notes:  notes_2605.16194_paper-json.md
+source: 2605.16194.txt
+
+-- quoted passages --
+  [OK] "is achievable in under an hour for a finished paper without touching t"
+  [OK] "Minimum viable compliance (C4) requires one file: paper.json with id, "
+  [OK] "0 (valid), 1 (schema violation), 2 (cross-reference violation), 3 (fil"
+  [OK] "a zero-dependency Python 3 script generated from schema.json by genera"
+  [OK] "It runs in two modes"
+  [OK] "a JSON Schema (Draft 2020-12)"
+  [OK] "is zero-dependency Python 3 and runs with uv run validator.py paper.js"
+  [OK] "In a five-paper pilot (claude-sonnet-4-5, PROSE vs. JSON conditions), "
+  [OK] "does not exist"
+  [OK] "The numbers are directionally consistent with C1-C3 but n=5 with one m"
+  [OK] "agent-read propagation network"
+  [OK] "Dual-form theorem"
+  [OK] "The hallucination was structurally valid (validator exits 0), not flag"
+  [OK] "In run 2, the PROSE control agent identified D4 correctly."
+  [OK] "the feedback loop the convention is designed to enable, observed once."
+  [OK] "Scope: 10+ papers, multiple models."
+  [OK] "Together they form the LLM-Agent-Readable Paper convention, version 0."
+  [OK] "Claims C1-C5, definitions D1-D4, and follow-up work items F1-F6 are ad"
+  [OK] "For LLM Agents Reading This Paper"
+  [OK] "n=5 with one model does not support
+  quantitative claims"
+  [OK] "as a
+  worked failure mode, not a measurement."
+  [OK] "every claim
+  retrieval against a compliant paper is one observation"
+  [OK] "each
+  reproduction attempt either succeeds or fails, and the ratio ov"
+  [OK] "the test is whether agents that read the
+  does-not-claim list still e"
+  [OK] "C4 is validated by adoption: if authors find compliance
+  too costly, "
+  [OK] "A stale or inaccurate paper.json is worse than none, because
+  agents "
+  [OK] "In run 2, the PROSE control agent identified D4 correctly. Not
+  becau"
+  [OK] "When definitions are absent or must be reconstructed, agents
+  fill th"
+  [OK] "The hallucination was structurally valid (validator exits 0), not
+  fl"
+  [OK] "Note: the validator checks structural compliance, that IDs are
+  decla"
+  [OK] "Each receipt records the agent identity, the node_id of the
+  paper re"
+  [OK] "The read-receipt graph
+  accumulating over time is the validation."
+
+-- numbers table --
+  [OK row 1] 1 numeric tokens found
+  [OK row 2] 1 numeric tokens found
+  [OK row 3] 4 numeric tokens found
+  [OK row 4] 3 numeric tokens found
+  [OK row 5] 1 numeric tokens found
+  [OK row 6] 2 numeric tokens found
+  [OK row 7] 2 numeric tokens found
+  [OK row 8] 3 numeric tokens found
+  [OK row 9] 2 numeric tokens found
+  [OK row 10] 2 numeric tokens found
+  [OK row 11] 2 numeric tokens found
+  [OK row 12] 7 numeric tokens found
+
+RESULT: all quoted passages and numeric tokens located in source.

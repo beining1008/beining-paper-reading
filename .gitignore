@@ -1,0 +1,5 @@
+# fetch_paper.py drops fetched PDFs and converted text into the working dir
+*.pdf
+*.txt
+__pycache__/
+*.pyc
