@@ -1,6 +1,6 @@
 # Reading notes -- Self-Reflective APIs (arXiv:2606.05037)
 
-Produced with the attached skill (beining-paper-reading).
+Produced with this skill (beining-paper-reading).
 Source: arXiv PDF, converted to plain text locally (reading-order
 mode). The repository was not used for these notes. Lens: agent memory
 and self-improving agents -- what the

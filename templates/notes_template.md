@@ -1,6 +1,6 @@
 # Reading notes -- <paper title> (arXiv:<id>)
 
-Produced with the attached skill (beining-paper-reading).
+Produced with this skill (beining-paper-reading).
 Source: arXiv PDF, converted to plain text locally. Repository not
 fetched. Lens: <one sentence stating what the reader's own work is
 about>.

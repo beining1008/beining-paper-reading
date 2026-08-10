@@ -1,6 +1,6 @@
 # Reading notes -- paper.json: A Coordination Convention for LLM-Agent-Actionable Papers (arXiv:2605.16194)
 
-Produced with the attached skill (beining-paper-reading).
+Produced with this skill (beining-paper-reading).
 Source: arXiv PDF, converted to plain text locally (reading-order
 mode). The repository was not used for these notes. Lens: agent memory
 and self-improving agents -- what gets
